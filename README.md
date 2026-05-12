@@ -1,2 +1,2 @@
 # jaybee-web-design
-Website that I've build for my web design business. 
+Ongoing development and marketing-focused revisions for the JayBee Web Design website, including UX improvements, SEO updates, lead generation enhancements, and content optimization.
