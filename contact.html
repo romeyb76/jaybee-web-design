@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B3WZ1Y3926"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-B3WZ1Y3926');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <style>
+        /* Optional enhancement: smooth fade animation for confirmation box */
+        .confirmation-message {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease;
+        }
+
+        .confirmation-message:not(.hidden) {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .confirmation-box {
+            background-color: #f4f4f4;
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 500px;
+            margin: 2rem auto;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .home-button {
+            display: inline-block;
+            margin-top: 1rem;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .home-button:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img class="logo" src="img/jaybee2-1.svg" alt="Logo">
+        <!-- Hamburger -->
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+            <ul class="navbar">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a class="btn btn-primary" href="contact.html">FREE QUOTE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <h1>CONTACT</h1>
+        <br>
+        <div>
+            <p class="form-intro">Please fill out the form below to get in touch with me.</p>
+            <br>
+            <form class="contact-form" id="contactForm" action="mail.php" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" required>
+
+                <label for="website">Website Name (Or Business Name)</label>
+                <input type="text" id="website" name="website">
+
+                <label for="message">Please explain your project needs.</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <div class="g-recaptcha" data-sitekey="6Ld5NooqAAAAAOQjJSEB-AM9zfRMMCYq_TC7xYD5"></div>
+
+                <button type="submit" class="submit-btn" name="submit">Submit</button>
+            </form>
+
+            <!-- Confirmation message (hidden until ?MessageSent is in URL) -->
+            <section class="confirmation-message hidden">
+                <div class="confirmation-box">
+                    <h2>Message Sent ✅</h2>
+                    <p>Thanks for reaching out! I’ve received your message and will get back to you shortly.</p>
+                    <a href="index.html" class="home-button">← Return to Homepage</a>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright &copy; <script>document.write(new Date().getFullYear())</script>
+            JayBee Web Design</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/jaybeewebdesign" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/jaybeewebdesign/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/jeromebiggins/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/romeyb76" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.upwork.com/freelancers/~0115b257a248fe357a?s=1044578476142100494" target="_blank" aria-label="Upwork"><i class="fa-brands fa-upwork"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const nav = document.querySelector('nav');
+        hamburger.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+
+        // ✅ Confirmation message logic
+        const params = new URLSearchParams(window.location.search);
+        if (params.has('MessageSent')) {
+            const confirmation = document.querySelector('.confirmation-message');
+            confirmation.classList.remove('hidden');
+
+            // Clean up the URL so message doesn’t persist after refresh
+            const cleanUrl = window.location.origin + window.location.pathname;
+            window.history.replaceState({}, document.title, cleanUrl);
+
+            // Auto-hide after 10 seconds (optional)
+            setTimeout(() => {
+                confirmation.classList.add('hidden');
+            }, 10000);
+        }
+    </script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</body>
+</html>
+    
