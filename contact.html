@@ -10,9 +10,10 @@
         gtag('config', 'G-B3WZ1Y3926');
     </script>
 
+    <title>Contact JayBee Web Design | Waco & Lorena, TX</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <meta name="description" content="Ready to improve your website? Contact JayBee Web Design for website design, redesign, maintenance, and SEO services for small businesses in Waco, Lorena, and beyond.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -67,18 +68,19 @@
         </div>
         <nav>
             <ul class="navbar">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="#projects">PROJECTS</a></li>
-                <li><a href="services.html">SERVICES</a></li>
-                <li><a href="#about">ABOUT</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
-                <li><a class="btn btn-primary" href="contact.html">FREE QUOTE</a></li>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="projects.html">CASE STUDIES</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a class="btn btn-primary" href="contact.html">REQUEST A FREE WEBSITE REVIEW</a></li>
             </ul>
         </nav>
     </header>
 
     <section class="contact-section">
-        <h1>CONTACT</h1>
+        <h1 style="font-family: 'PT-Sans', sans-serif;">Let's Talk About Your Website</h1>
+        <p>Have a new website in mind, need to redesign an existing site, or need help keeping your website running smoothly? Tell me about your business and what you need. JayBee Web Design works with small businesses in Waco, Lorena, and surrounding areas.</p>
         <br>
         <div>
             <p class="form-intro">Please fill out the form below to get in touch with me.</p>
@@ -88,13 +90,26 @@
                 <input type="text" id="name" name="name" required>
 
                 <label for="email">Email:</label>
-                <input type="text" id="email" name="email" required>
+                <input type="email" id="email" name="email" required>
 
                 <label for="website">Website Name (Or Business Name)</label>
                 <input type="text" id="website" name="website">
 
-                <label for="message">Please explain your project needs.</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
+                <label for="issue">What can I help you with?</label>
+                <select id="issue" name="issue" required>
+                    <option value="">--Please choose an option--</option>
+                    <option value="new-website">New Website</option>
+                    <option value="website-redesign">Website Redesign</option>
+                    <option value="website-maintenance">Website Maintenance & Support</option>
+                    <option value="seo">SEO</option>
+                    <option value="website-review">Website Review</option>
+                    <option value="website-troubleshooting">Website Troubleshooting</option>
+                    <option value="not-sure">I'm Not Sure - I Need Some Guidance</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="message">Tell me a litte about your project.</label>
+                <textarea id="message" name="message" rows="5" required placeholder="What are you hoping to accomplish with your website? Include any problems you're experiencing, goals you have, or changes you'd like to make."></textarea>
 
                 <div class="g-recaptcha" data-sitekey="6Ld5NooqAAAAAOQjJSEB-AM9zfRMMCYq_TC7xYD5"></div>
 
